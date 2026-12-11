@@ -1,24 +1,370 @@
 
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>企画一覧｜暁秀祭2027</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+
+  <link rel="stylesheet" href="CSS/style.css">
+  <script src="js/script.js" defer></script>
+
+  <style>
+    .project-intro {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 55px;
+      line-height: 2;
+    }
+
+    .project-category {
+      margin: 65px 0 25px;
+      text-align: center;
+    }
+
+    .project-category .eyebrow {
+      letter-spacing: 3px;
+      color: #ad8b50;
+      font-family: "Playfair Display", serif;
+    }
+
+    .project-category h2 {
+      font-size: clamp(24px, 4vw, 34px);
+      margin: 10px 0;
+      color: #26344b;
+    }
+
+    .project-category p {
+      color: #777;
+      font-size: 14px;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 25px;
+    }
+
+    .project-card {
+      background: #fff;
+      border-radius: 5px;
+      overflow: hidden;
+      border: 1px solid #e8e2d8;
+      box-shadow: 0 8px 25px rgba(25, 35, 50, .07);
+    }
+
+    .project-photo {
+      height: 210px;
+      background: linear-gradient(135deg, #e9e3d8, #c9c1b2);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #7b7469;
+      font-family: "Playfair Display", serif;
+      letter-spacing: 4px;
+      font-size: 17px;
+    }
+
+    .project-card-body {
+      padding: 24px;
+    }
+
+    .card-label {
+      color: #ad8b50;
+      font-family: "Playfair Display", serif;
+      font-size: 12px;
+      letter-spacing: 2px;
+    }
+
+    .project-card h3 {
+      font-size: 20px;
+      color: #26344b;
+      margin: 12px 0;
+    }
+
+    .project-card-body > p {
+      color: #666;
+      font-size: 14px;
+      line-height: 1.9;
+      min-height: 55px;
+    }
+
+    .project-info {
+      border-top: 1px solid #eee8df;
+      margin-top: 20px;
+      padding-top: 12px;
+    }
+
+    .project-info div {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 7px 0;
+      font-size: 13px;
+    }
+
+    .project-info dt {
+      color: #987b4d;
+      font-weight: 600;
+    }
+
+    .project-info dd {
+      margin: 0;
+      color: #555;
+      text-align: right;
+    }
+
+    .project-notice {
+      text-align: center;
+      margin: 35px 0;
+      color: #888;
+      font-size: 13px;
+    }
+
+    @media (max-width: 850px) {
+      .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 560px) {
+      .project-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .project-photo {
+        height: 190px;
+      }
+
+      .project-card-body {
+        padding: 20px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<header class="site-header"><a class="brand" href="index.html"><span class="brand-en">GYOSHU FESTIVAL</span><span class="brand-ja">暁秀祭 <b>2027</b></span></a><button class="menu-toggle" type="button" aria-expanded="false">MENU</button><nav class="global-nav"><a href="index.html">HOME</a><a href="chorus.html">中学合唱</a><a class="current" href="projects.html">企画一覧</a><a href="videos.html">OP・ED映像</a><a href="index.html#access">ACCESS</a></nav></header>
+
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-en">GYOSHU FESTIVAL</span>
+    <span class="brand-ja">暁秀祭 <b>2027</b></span>
+  </a>
+
+  <button class="menu-toggle" type="button" aria-expanded="false">
+    MENU
+  </button>
+
+  <nav class="global-nav">
+    <a href="index.html">HOME</a>
+    <a href="chorus.html">中学合唱</a>
+    <a class="current" href="projects.html">企画一覧</a>
+    <a href="videos.html">OP・ED映像</a>
+    <a href="index.html#access">ACCESS</a>
+  </nav>
+</header>
+
 <main>
-  <section class="page-hero page-hero-projects"><p class="eyebrow">FESTIVAL GUIDE</p><h1>企画一覧</h1><p>PROJECTS</p></section>
-  <section class="section-wrap page-content"><p class="section-kicker">FOOD / CLUB / CLASS</p><h2 class="section-title">高校模擬店・部活動</h2><p class="intro-copy">各企画の内容や場所などを掲載します。</p>
-    <div class="project-grid">
-      <article class="project-card"><div class="placeholder-image">PHOTO</div><div class="project-card-body"><span class="card-label">FOOD &amp; SHOP</span><h3>企画名を入力</h3><p>企画の内容・おすすめポイントを入力してください。</p><dl><div><dt>場所</dt><dd>使用教室</dd></div><div><dt>価格</dt><dd>未定</dd></div><div><dt>所要時間</dt><dd>未定</dd></div></dl></div></article>
-      <article class="project-card"><div class="placeholder-image">PHOTO</div><div class="project-card-body"><span class="card-label">CLUB</span><h3>部活動名を入力</h3><p>展示・発表内容を入力してください。</p><dl><div><dt>場所</dt><dd>使用教室</dd></div><div><dt>価格</dt><dd>無料・未定</dd></div><div><dt>所要時間</dt><dd>自由見学</dd></div></dl></div></article>
-      <article class="project-card"><div class="placeholder-image">PHOTO</div><div class="project-card-body"><span class="card-label">CLASS PROJECT</span><h3>クラス企画名を入力</h3><p>企画の内容・おすすめポイントを入力してください。</p><dl><div><dt>場所</dt><dd>使用教室</dd></div><div><dt>価格</dt><dd>未定</dd></div><div><dt>所要時間</dt><dd>未定</dd></div></dl></div></article>
-    </div>
-    <p class="notice">※現在は入力例です。実際の企画情報が決まり次第、内容を変更してください。</p>
+
+  <section class="page-hero page-hero-projects">
+    <p class="eyebrow">FESTIVAL GUIDE</p>
+    <h1>企画一覧</h1>
+    <p>PROJECTS</p>
   </section>
-</main><footer class="site-footer"><a class="footer-brand" href="index.html">暁秀祭 2027</a><small>© 2027 GYOSHU FESTIVAL</small></footer>
-</body></html>
+
+  <section class="section-wrap page-content">
+
+    <div class="project-intro">
+      <p class="section-kicker">GYOSHU FESTIVAL 2027</p>
+      <h2 class="section-title">暁秀祭を楽しもう</h2>
+      <p>
+        暁秀祭を彩るさまざまな企画をご紹介します。
+        クラス企画や部活動など、ぜひ会場を巡ってお楽しみください。
+      </p>
+    </div>
+
+    <!-- 高校模擬店 -->
+
+    <div class="project-category">
+      <p class="eyebrow">FOOD & SHOP</p>
+      <h2>高校模擬店</h2>
+      <p>高校生による個性豊かな企画</p>
+    </div>
+
+    <div class="project-grid">
+
+      <article class="project-card">
+        <div class="project-photo">PHOTO</div>
+        <div class="project-card-body">
+          <span class="card-label">FOOD & SHOP</span>
+          <h3>企画名を入力</h3>
+          <p>企画の内容やおすすめポイントを紹介します。</p>
+          <dl class="project-info">
+            <div><dt>場所</dt><dd>使用教室</dd></div>
+            <div><dt>価格</dt><dd>未定</dd></div>
+            <div><dt>所要時間</dt><dd>未定</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-photo">PHOTO</div>
+        <div class="project-card-body">
+          <span class="card-label">FOOD & SHOP</span>
+          <h3>企画名を入力</h3>
+          <p>企画の内容やおすすめポイントを紹介します。</p>
+          <dl class="project-info">
+            <div><dt>場所</dt><dd>使用教室</dd></div>
+            <div><dt>価格</dt><dd>未定</dd></div>
+            <div><dt>所要時間</dt><dd>未定</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-photo">PHOTO</div>
+        <div class="project-card-body">
+          <span class="card-label">FOOD & SHOP</span>
+          <h3>企画名を入力</h3>
+          <p>企画の内容やおすすめポイントを紹介します。</p>
+          <dl class="project-info">
+            <div><dt>場所</dt><dd>使用教室</dd></div>
+            <div><dt>価格</dt><dd>未定</dd></div>
+            <div><dt>所要時間</dt><dd>未定</dd></div>
+          </dl>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- クラス企画 -->
+
+    <div class="project-category">
+      <p class="eyebrow">CLASS PROJECT</p>
+      <h2>クラス企画</h2>
+      <p>各クラスによる楽しい企画</p>
+    </div>
+
+    <div class="project-grid">
+
+      <article class="project-card">
+        <div class="project-photo">PHOTO</div>
+        <div class="project-card-body">
+          <span class="card-label">CLASS PROJECT</span>
+          <h3>クラス企画名を入力</h3>
+          <p>クラス企画の内容を紹介します。</p>
+          <dl class="project-info">
+            <div><dt>場所</dt><dd>使用教室</dd></div>
+            <div><dt>価格</dt><dd>未定</dd></div>
+            <div><dt>所要時間</dt><dd>未定</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-photo">PHOTO</div>
+        <div class="project-card-body">
+          <span class="card-label">CLASS PROJECT</span>
+          <h3>クラス企画名を入力</h3>
+          <p>クラス企画の内容を紹介します。</p>
+          <dl class="project-info">
+            <div><dt>場所</dt><dd>使用教室</dd></div>
+            <div><dt>価格</dt><dd>未定</dd></div>
+            <div><dt>所要時間</dt><dd>未定</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-photo">PHOTO</div>
+        <div class="project-card-body">
+          <span class="card-label">CLASS PROJECT</span>
+          <h3>クラス企画名を入力</h3>
+          <p>クラス企画の内容を紹介します。</p>
+          <dl class="project-info">
+            <div><dt>場所</dt><dd>使用教室</dd></div>
+            <div><dt>価格</dt><dd>未定</dd></div>
+            <div><dt>所要時間</dt><dd>未定</dd></div>
+          </dl>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- 部活動 -->
+
+    <div class="project-category">
+      <p class="eyebrow">CLUB ACTIVITIES</p>
+      <h2>部活動</h2>
+      <p>日頃の活動の成果をぜひご覧ください</p>
+    </div>
+
+    <div class="project-grid">
+
+      <article class="project-card">
+        <div class="project-photo">PHOTO</div>
+        <div class="project-card-body">
+          <span class="card-label">CLUB</span>
+          <h3>部活動名を入力</h3>
+          <p>展示・発表内容を紹介します。</p>
+          <dl class="project-info">
+            <div><dt>場所</dt><dd>使用教室</dd></div>
+            <div><dt>価格</dt><dd>無料・未定</dd></div>
+            <div><dt>所要時間</dt><dd>自由見学</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-photo">PHOTO</div>
+        <div class="project-card-body">
+          <span class="card-label">CLUB</span>
+          <h3>部活動名を入力</h3>
+          <p>展示・発表内容を紹介します。</p>
+          <dl class="project-info">
+            <div><dt>場所</dt><dd>使用教室</dd></div>
+            <div><dt>価格</dt><dd>無料・未定</dd></div>
+            <div><dt>所要時間</dt><dd>自由見学</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-photo">PHOTO</div>
+        <div class="project-card-body">
+          <span class="card-label">CLUB</span>
+          <h3>部活動名を入力</h3>
+          <p>展示・発表内容を紹介します。</p>
+          <dl class="project-info">
+            <div><dt>場所</dt><dd>使用教室</dd></div>
+            <div><dt>価格</dt><dd>無料・未定</dd></div>
+            <div><dt>所要時間</dt><dd>自由見学</dd></div>
+          </dl>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="project-notice">
+      ※現在は入力例です。実際の企画情報が決まり次第、内容を更新します。
+    </p>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <a class="footer-brand" href="index.html">暁秀祭 2027</a>
+  <small>© 2027 GYOSHU FESTIVAL</small>
+</footer>
+
+</body>
+</html>
