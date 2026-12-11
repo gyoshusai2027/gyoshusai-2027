@@ -4,20 +4,152 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>キッチンカー｜暁秀祭2027</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+
+  <style>
+    .page-hero {
+      min-height: 520px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      background: linear-gradient(
+        110deg,
+        #10213b 0%,
+        #244766 55%,
+        #a78a68 100%
+      );
+      padding: 80px 20px;
+    }
+
+    .page-hero .eyebrow {
+      color: #e2c58e;
+      font-family: "Playfair Display", serif;
+      letter-spacing: 4px;
+      font-size: 12px;
+    }
+
+    .page-hero h1 {
+      color: #fff;
+      font-size: clamp(38px, 6vw, 64px);
+      letter-spacing: 5px;
+      margin: 20px 0;
+    }
+
+    .page-hero > p:last-child {
+      color: #fff;
+      font-size: 15px;
+    }
+
+    .food-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 25px;
+      margin-top: 35px;
+    }
+
+    .food-card {
+      background: #fff;
+      border: 1px solid #e8e2d8;
+      box-shadow: 0 8px 25px rgba(25, 35, 50, .07);
+    }
+
+    .food-photo {
+      height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e9e3d8, #c9c1b2);
+      color: #7b7469;
+      font-family: "Playfair Display", serif;
+      letter-spacing: 4px;
+    }
+
+    .food-card-body {
+      padding: 24px;
+    }
+
+    .food-card .card-label {
+      color: #ad8b50;
+      font-family: "Playfair Display", serif;
+      letter-spacing: 2px;
+      font-size: 12px;
+    }
+
+    .food-card h3 {
+      color: #26344b;
+      font-size: 21px;
+      margin: 12px 0 18px;
+    }
+
+    .food-card-body p {
+      color: #666;
+      font-size: 14px;
+      line-height: 1.9;
+      border-top: 1px solid #eee8df;
+      padding-top: 9px;
+      margin: 9px 0 0;
+    }
+
+    .food-notice {
+      margin-top: 45px;
+      padding: 30px;
+      background: #f5f2ec;
+      text-align: center;
+      line-height: 2;
+      color: #555;
+    }
+
+    @media (max-width: 850px) {
+      .food-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 560px) {
+      .page-hero {
+        min-height: 390px;
+      }
+
+      .food-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .food-photo {
+        height: 190px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
-  <a href="index.html">暁秀祭2027</a>
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-en">GYOSHU FESTIVAL</span>
+    <span class="brand-ja">暁秀祭 <b>2027</b></span>
+  </a>
 
-  <nav>
+  <button class="menu-toggle" type="button" aria-expanded="false">
+    MENU
+  </button>
+
+  <nav class="global-nav">
     <a href="index.html">ホーム</a>
+    <a href="chorus.html">中学合唱</a>
     <a href="projects.html">企画一覧</a>
     <a href="stage.html">OP・ED映像</a>
-    <a href="food.html">キッチンカー</a>
+    <a class="current" href="food.html">キッチンカー</a>
     <a href="timetable.html">タイムテーブル</a>
     <a href="map.html">校内マップ</a>
   </nav>
@@ -25,70 +157,77 @@
 
 <main>
 
-  <section class="hero">
-    <p>GYOSHU SAI 2027</p>
+  <section class="page-hero">
+    <p class="eyebrow">GYOSHU FESTIVAL 2027</p>
     <h1>キッチンカー</h1>
     <p>おいしいグルメが大集合！</p>
   </section>
 
-  <section>
-    <p class="section-label">FOOD TRUCK</p>
-    <h2>出店キッチンカー</h2>
-    <p>暁秀祭にやってくるキッチンカーを紹介します。</p>
+  <section class="section-wrap page-content">
 
-    <div class="photo-list">
+    <p class="section-kicker">FOOD TRUCK</p>
+    <h2 class="section-title">出店キッチンカー</h2>
 
-      <div>
-        <div class="food-placeholder">
-          <p>PHOTO</p>
+    <p class="intro-copy">
+      暁秀祭にやってくるキッチンカーをご紹介します。
+      お店やメニューの詳細は決まり次第公開します。
+    </p>
+
+    <div class="food-grid">
+
+      <article class="food-card">
+        <div class="food-photo">PHOTO</div>
+        <div class="food-card-body">
+          <span class="card-label">FOOD TRUCK 01</span>
+          <h3>キッチンカー 1</h3>
+          <p>店名：後日公開</p>
+          <p>メニュー：後日公開</p>
+          <p>価格：後日公開</p>
+          <p>出店場所：後日公開</p>
         </div>
-        <h3>キッチンカー 1</h3>
-        <p>店名：後日公開</p>
-        <p>メニュー：後日公開</p>
-        <p>価格：後日公開</p>
-        <p>出店場所：後日公開</p>
-      </div>
+      </article>
 
-      <div>
-        <div class="food-placeholder">
-          <p>PHOTO</p>
+      <article class="food-card">
+        <div class="food-photo">PHOTO</div>
+        <div class="food-card-body">
+          <span class="card-label">FOOD TRUCK 02</span>
+          <h3>キッチンカー 2</h3>
+          <p>店名：後日公開</p>
+          <p>メニュー：後日公開</p>
+          <p>価格：後日公開</p>
+          <p>出店場所：後日公開</p>
         </div>
-        <h3>キッチンカー 2</h3>
-        <p>店名：後日公開</p>
-        <p>メニュー：後日公開</p>
-        <p>価格：後日公開</p>
-        <p>出店場所：後日公開</p>
-      </div>
+      </article>
 
-      <div>
-        <div class="food-placeholder">
-          <p>PHOTO</p>
+      <article class="food-card">
+        <div class="food-photo">PHOTO</div>
+        <div class="food-card-body">
+          <span class="card-label">FOOD TRUCK 03</span>
+          <h3>キッチンカー 3</h3>
+          <p>店名：後日公開</p>
+          <p>メニュー：後日公開</p>
+          <p>価格：後日公開</p>
+          <p>出店場所：後日公開</p>
         </div>
-        <h3>キッチンカー 3</h3>
-        <p>店名：後日公開</p>
-        <p>メニュー：後日公開</p>
-        <p>価格：後日公開</p>
-        <p>出店場所：後日公開</p>
-      </div>
+      </article>
 
     </div>
-  </section>
 
-  <section>
-    <div class="news-item">
+    <div class="food-notice">
       <h3>キッチンカーについて</h3>
       <p>
         出店店舗やメニューなどの詳細は、
         決まり次第こちらでお知らせします。
       </p>
     </div>
+
   </section>
 
 </main>
 
-<footer>
-  <p>暁秀祭2027 公式サイト</p>
-  <p>© 暁秀祭2027</p>
+<footer class="site-footer">
+  <a class="footer-brand" href="index.html">暁秀祭 2027</a>
+  <small>© 2027 GYOSHU FESTIVAL</small>
 </footer>
 
 </body>
