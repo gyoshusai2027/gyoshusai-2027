@@ -813,3 +813,275 @@ img {
     display: none;
   }
 }
+
+/* ========================================
+   OTHER PAGES DESIGN FIX
+======================================== */
+
+/* 各ページのヘッダー */
+header:not(.site-header) {
+  min-height: 86px;
+  padding: 0 6.5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  gap: 20px;
+}
+
+header > a {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: .08em;
+}
+
+header nav,
+header .nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+header nav a,
+header .nav a {
+  font-size: 12px;
+  color: #4d586a;
+}
+
+/* 各ページのタイトル部分 */
+.hero > p:first-child {
+  color: var(--light-gold);
+  font: 600 11px "Playfair Display", serif;
+  letter-spacing: .24em;
+}
+
+.hero > h1 {
+  font-size: clamp(38px, 6vw, 58px);
+  font-weight: 500;
+  letter-spacing: .12em;
+  text-align: center;
+  margin: 12px 0;
+}
+
+.hero > p:last-child {
+  font-size: 13px;
+  letter-spacing: .08em;
+  text-align: center;
+}
+
+/* ページ内の各セクション */
+.hero ~ section {
+  width: min(1120px, 86%);
+  margin: 0 auto;
+  padding: 65px 0;
+}
+
+.hero ~ section h2 {
+  font-size: 27px;
+  font-weight: 500;
+  letter-spacing: .08em;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 15px;
+}
+
+.section-label {
+  color: var(--gold);
+  font: 600 11px "Playfair Display", serif;
+  letter-spacing: .2em;
+}
+
+/* 企画・キッチンカー一覧 */
+.photo-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.photo-list > a,
+.photo-list > div {
+  display: block;
+  background: white;
+  border: 1px solid var(--line);
+  padding: 25px;
+  transition: .25s;
+}
+
+.photo-list > a:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(24,36,58,.08);
+}
+
+.photo-list h3 {
+  font-size: 19px;
+  letter-spacing: .05em;
+}
+
+.photo-list p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* キッチンカー画像の仮表示 */
+.food-placeholder {
+  min-height: 180px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg,#d9dce0,#f0eee8);
+  color: var(--gold);
+  letter-spacing: .2em;
+}
+
+/* 映像ページ */
+.movie-box {
+  margin-top: 25px;
+}
+
+.movie-placeholder {
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg,#202d43,#687487);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.movie-placeholder p:first-child {
+  font: 600 28px "Playfair Display",serif;
+  color: var(--light-gold);
+  letter-spacing: .15em;
+}
+
+/* お知らせ */
+.news-item {
+  background: white;
+  border: 1px solid var(--line);
+  padding: 25px;
+  margin-top: 25px;
+}
+
+.news-item h3 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.news-item p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* タイムテーブル */
+.schedule-list {
+  margin-top: 30px;
+}
+
+.schedule-item {
+  display: flex;
+  gap: 25px;
+  padding: 22px;
+  border-bottom: 1px solid var(--line);
+  background: white;
+}
+
+.schedule-time {
+  color: var(--gold);
+  font-weight: 700;
+  min-width: 65px;
+}
+
+.schedule-content h3 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.schedule-content p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* 校内マップ */
+.container {
+  width: min(1120px, 86%);
+  margin: 0 auto;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.content-section {
+  padding: 55px 0;
+}
+
+.content-section h2 {
+  font-size: 25px;
+  font-weight: 500;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+}
+
+.map-placeholder {
+  min-height: 260px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg,#e3e1dc,#f5f2eb);
+  color: var(--muted);
+  margin-top: 20px;
+}
+
+/* 各ページのフッター */
+footer:not(.site-footer) {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+footer p {
+  font-size: 12px;
+}
+
+/* スマートフォン */
+@media (max-width: 800px) {
+  header:not(.site-header) {
+    padding: 18px 5%;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  header nav,
+  header .nav {
+    gap: 12px;
+  }
+
+  .photo-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 540px) {
+  .hero ~ section {
+    width: 88%;
+    padding: 45px 0;
+  }
+
+  .photo-list {
+    grid-template-columns: 1fr;
+  }
+
+  .schedule-item {
+    gap: 12px;
+    padding: 18px 12px;
+  }
+
+  .container {
+    width: 88%;
+  }
+}
+
