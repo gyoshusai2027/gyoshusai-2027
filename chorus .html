@@ -1,22 +1,217 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>中学合唱｜暁秀祭2027</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+
+  <style>
+    .page-hero {
+      min-height: 520px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      background: linear-gradient(110deg, #10213b 0%, #244766 55%, #a78a68 100%);
+      padding: 80px 20px;
+    }
+
+    .page-hero .eyebrow {
+      color: #e2c58e;
+      font-family: "Playfair Display", serif;
+      letter-spacing: 4px;
+      font-size: 12px;
+    }
+
+    .page-hero h1 {
+      color: #fff;
+      font-size: clamp(38px, 6vw, 64px);
+      letter-spacing: 5px;
+      margin: 20px 0;
+    }
+
+    .page-hero > p:last-child {
+      color: #e2c58e;
+      font-family: "Playfair Display", serif;
+      letter-spacing: 5px;
+    }
+
+    .chorus-intro {
+      text-align: center;
+      max-width: 750px;
+      margin: 0 auto 55px;
+      line-height: 2;
+    }
+
+    .class-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .class-card {
+      background: #fff;
+      border: 1px solid #e8e2d8;
+      box-shadow: 0 8px 25px rgba(25, 35, 50, .07);
+      overflow: hidden;
+    }
+
+    .class-photo {
+      height: 230px;
+      background: linear-gradient(135deg, #e9e3d8, #c9c1b2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #7b7469;
+      font-family: "Playfair Display", serif;
+      letter-spacing: 4px;
+    }
+
+    .class-card-body {
+      padding: 26px;
+    }
+
+    .class-card .card-label {
+      color: #ad8b50;
+      font-family: "Playfair Display", serif;
+      font-size: 12px;
+      letter-spacing: 2px;
+    }
+
+    .class-card h3 {
+      color: #26344b;
+      font-size: 23px;
+      margin: 14px 0 20px;
+    }
+
+    .class-card-body p {
+      color: #666;
+      font-size: 14px;
+      line-height: 2;
+      border-top: 1px solid #eee8df;
+      padding-top: 13px;
+      margin-top: 13px;
+    }
+
+    .class-card-body b {
+      color: #987b4d;
+    }
+
+    @media (max-width: 850px) {
+      .class-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 560px) {
+      .page-hero {
+        min-height: 390px;
+      }
+
+      .class-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .class-photo {
+        height: 200px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<header class="site-header"><a class="brand" href="index.html"><span class="brand-en">GYOSHU FESTIVAL</span><span class="brand-ja">暁秀祭 <b>2027</b></span></a><button class="menu-toggle" type="button" aria-expanded="false">MENU</button><nav class="global-nav"><a href="index.html">HOME</a><a class="current" href="chorus.html">中学合唱</a><a href="projects.html">企画一覧</a><a href="videos.html">OP・ED映像</a><a href="index.html#access">ACCESS</a></nav></header>
+
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-en">GYOSHU FESTIVAL</span>
+    <span class="brand-ja">暁秀祭 <b>2027</b></span>
+  </a>
+
+  <button class="menu-toggle" type="button" aria-expanded="false">
+    MENU
+  </button>
+
+  <nav class="global-nav">
+    <a href="index.html">HOME</a>
+    <a class="current" href="chorus.html">中学合唱</a>
+    <a href="projects.html">企画一覧</a>
+    <a href="stage.html">OP・ED映像</a>
+    <a href="index.html#access">ACCESS</a>
+  </nav>
+</header>
+
 <main>
-  <section class="page-hero page-hero-chorus"><p class="eyebrow">JUNIOR HIGH SCHOOL</p><h1>中学合唱</h1><p>CHORUS</p></section>
-  <section class="section-wrap page-content"><p class="section-kicker">CLASS PERFORMANCE</p><h2 class="section-title">クラスごとの合唱紹介</h2><p class="intro-copy">各クラスの歌う曲や意気込みを紹介します。</p>
-    <div class="class-grid">
-      <article class="class-card"><div class="placeholder-image">PHOTO</div><div class="class-card-body"><span class="card-label">JUNIOR HIGH</span><h3>中学1年</h3><p><b>歌う曲</b>：曲名を入力してください</p><p><b>意気込み</b>：クラスの意気込みを入力してください。</p></div></article>
-      <article class="class-card"><div class="placeholder-image">PHOTO</div><div class="class-card-body"><span class="card-label">JUNIOR HIGH</span><h3>中学2年</h3><p><b>歌う曲</b>：曲名を入力してください</p><p><b>意気込み</b>：クラスの意気込みを入力してください。</p></div></article>
-      <article class="class-card"><div class="placeholder-image">PHOTO</div><div class="class-card-body"><span class="card-label">JUNIOR HIGH</span><h3>中学3年</h3><p><b>歌う曲</b>：曲名を入力してください</p><p><b>意気込み</b>：クラスの意気込みを入力してください。</p></div></article>
-    </div>
+
+  <section class="page-hero page-hero-chorus">
+    <p class="eyebrow">JUNIOR HIGH SCHOOL</p>
+    <h1>中学合唱</h1>
+    <p>CHORUS</p>
   </section>
-</main><footer class="site-footer"><a class="footer-brand" href="index.html">暁秀祭 2027</a><small>© 2027 GYOSHU FESTIVAL</small></footer>
-</body></html>
+
+  <section class="section-wrap page-content">
+
+    <div class="chorus-intro">
+      <p class="section-kicker">CLASS PERFORMANCE</p>
+      <h2 class="section-title">クラスごとの合唱紹介</h2>
+      <p class="intro-copy">
+        各クラスの歌う曲や意気込みをご紹介します。
+        クラスごとの個性あふれる歌声をお楽しみください。
+      </p>
+    </div>
+
+    <div class="class-grid">
+
+      <article class="class-card">
+        <div class="class-photo">PHOTO</div>
+        <div class="class-card-body">
+          <span class="card-label">JUNIOR HIGH</span>
+          <h3>中学1年</h3>
+          <p><b>歌う曲</b><br>曲名を入力してください</p>
+          <p><b>意気込み</b><br>クラスの意気込みを入力してください。</p>
+        </div>
+      </article>
+
+      <article class="class-card">
+        <div class="class-photo">PHOTO</div>
+        <div class="class-card-body">
+          <span class="card-label">JUNIOR HIGH</span>
+          <h3>中学2年</h3>
+          <p><b>歌う曲</b><br>曲名を入力してください</p>
+          <p><b>意気込み</b><br>クラスの意気込みを入力してください。</p>
+        </div>
+      </article>
+
+      <article class="class-card">
+        <div class="class-photo">PHOTO</div>
+        <div class="class-card-body">
+          <span class="card-label">JUNIOR HIGH</span>
+          <h3>中学3年</h3>
+          <p><b>歌う曲</b><br>曲名を入力してください</p>
+          <p><b>意気込み</b><br>クラスの意気込みを入力してください。</p>
+        </div>
+      </article>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <a class="footer-brand" href="index.html">暁秀祭 2027</a>
+  <small>© 2027 GYOSHU FESTIVAL</small>
+</footer>
+
+</body>
+</html>
