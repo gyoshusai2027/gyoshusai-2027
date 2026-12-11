@@ -1085,3 +1085,26 @@ footer p {
   }
 }
 
+/* 全ページのタイトル背景を統一 */
+.page-hero {
+  background: linear-gradient(
+    110deg,
+    #10213b 0%,
+    #244766 55%,
+    #a78a68 100%
+  ) !important;
+  color: #fff;
+}
+
+.page-hero .eyebrow {
+  color: #e2c58e;
+}
+
+.page-hero h1 {
+  color: #fff;
+}
+
+.page-hero > p:last-child {
+  color: #e2c58e;
+}
+
